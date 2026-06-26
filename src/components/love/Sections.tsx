@@ -6,8 +6,8 @@ import { Heart, Sparkles } from "lucide-react";
 // import constellation from "@/assets/constellation.jpg";
 // import letterImg from "@/assets/letter.jpg";
 // import dreamHome from "@/assets/dream-home.jpg";
+import weddingDay from "@/assets/wedding-day.jpg";
 import heroCouple from "@/assets/hero-couple.jpg";
-import weddingDay from "@/assets/wedding-day.JPG";
 
 import firstSelfi from "@/assets/firstselfi.jpeg";
 import sunset from "@/assets/sunset.jpeg";
